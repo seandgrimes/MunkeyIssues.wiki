@@ -1,0 +1,1 @@
+![Overall Architecture](http://i.imgur.com/9suzVwD.png)
